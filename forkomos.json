@@ -1,0 +1,12 @@
+{
+  "device": "pc",
+  "genres": [
+    "puzzle"
+  ],
+  "orientation": "any",
+  "multiplayer": false,
+  "summary": "First release: nine haunted rooms to tidy without waking the cat",
+  "description": "Tidy a haunted mansion without waking the huge black cat asleep in it. You are a small house ghost in a match-3 with no timer: swap while the cat purrs out and the noise is hidden, swap while it breathes in and it hears you. Flip gravity for new matches, chain them into a lullaby and pick one of three upgrades after each room. Gamepad, keyboard or mouse. In Korean. Black and white silhouettes, lettering and chiptune sound are all made in code.",
+  "serveDir": "/game",
+  "requestedAt": "2026-12-26T22:05:30Z"
+}
